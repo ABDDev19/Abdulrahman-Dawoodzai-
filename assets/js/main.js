@@ -1,0 +1,13 @@
+$(document).ready(function () {
+  $("#menu").click(function () {
+    $(this).toggleClass("fas fa-times");
+
+    $("header").toggleClass("toggle");
+  });
+
+  $(window).on("scroll load", function () {
+    $("#menu").removeClass("fas fa-times");
+
+    $("header").removeClass("toggle");
+  });
+});
